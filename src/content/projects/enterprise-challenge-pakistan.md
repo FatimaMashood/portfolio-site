@@ -21,7 +21,7 @@ publish: true
 I joined the SEED Ventures team in 2022, as the 2021-22 cycle of Enterprise Challenge Pakistan moved towards its national finals, and worked as the programme's communications lead. I also facilitated programme management, logistics and operations with my programme head, Mariyam Toor, the programme manager at SEED Ventures.
 
 <figure class="inline-figure is-small">
-  <a href="https://www.facebook.com/share/v/1ARKqUYU6v/"><img src="/images/enterprise-challenge-pakistan/team-1200.webp" alt="The SEED Ventures programme team standing together in a garden." loading="lazy" /></a>
+  <img src="/images/enterprise-challenge-pakistan/team-1200.webp" alt="The SEED Ventures programme team standing together in a garden." loading="lazy" />
   <figcaption>Enterprise Challenge Pakistan team | SEED Ventures | Karachi</figcaption>
 </figure>
 
