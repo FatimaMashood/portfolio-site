@@ -115,6 +115,8 @@ a {
   line-height: 1;
 }
 
+.project-heading h1.one-line { max-width: none; }
+
 .page-intro p,
 .project-heading .subtitle {
   max-width: 52rem;
@@ -1799,4 +1801,27 @@ h1,
   .other-grid .book-page {
     transition: none;
   }
+}
+
+/* two figures side by side, stacking on narrow screens */
+.figure-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  margin: 28px 0;
+}
+
+.figure-row .inline-figure {
+  flex: 1 1 15rem;
+  max-width: 20rem;
+  margin: 0;
+}
+
+.video-frame {
+  width: 100%;
+  max-width: 32rem;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  margin: 28px 0 8px;
 }
