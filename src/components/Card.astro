@@ -19,6 +19,7 @@ const { entry, fx } = Astro.props;
 const { title, slug, subtitle } = entry.data;
 const evidenceLabels: Record<string, string> = {
   'enterprise-challenge-pakistan': '715 students, 48 schools',
+  programmes: 'Karachi and Den Haag',
   'meta-media-sovereign-bacteria': 'group project',
   'cat-computer-interaction': 'pilot, 3 cats',
   'inclusive-mobility': '2018 service proposal',
@@ -29,6 +30,7 @@ const evidenceLabels: Record<string, string> = {
   'media-language-victim-blaming': 'TOI crime news, UP 2019',
 };
 const descriptions: Record<string, string> = {
+  programmes: 'Cover of the Enterprise Challenge Pakistan 2021-22 impact report, showing students celebrating.',
   'enterprise-challenge-pakistan': 'Cover of the Enterprise Challenge Pakistan 2021-22 impact report, showing students celebrating.',
   'meta-media-sovereign-bacteria': 'This group-project photograph shows sauerkraut jars, two fictional passports with fingerprint seals and fictional state names, and small fingerprint flags in a bowl of sauerkraut, without showing people.',
   'cat-computer-interaction': 'Our drawing of the three-cat pilot setup: a black cat on a pink mat and a fish toy swinging from a rod above it. On hover or keyboard focus the toy moves along its dotted path and the cat follows it.',
@@ -52,7 +54,7 @@ const descriptionId = `project-card-${slug}-description`;
         {slug === 'cat-computer-interaction' && <ChaseCover />}
     {slug === 'inclusive-mobility' && <HoverSwapCover a="/images/inclusive-mobility/mobility-03-suzuki-bolan" b="/images/inclusive-mobility/mobility-04-ramp-diagram" />}
     {slug === 'v2-hear-me-out' && <PhotoCover src="/images/v2-hear-me-out/_MG_4946" position="50% 50%" />}
-    {slug === 'enterprise-challenge-pakistan' && <PhotoCover src="/images/enterprise-challenge-pakistan/report-cover" avif={false} fit="contain" />}
+    {(slug === 'enterprise-challenge-pakistan' || slug === 'programmes') && <PhotoCover src="/images/enterprise-challenge-pakistan/report-cover" avif={false} fit="contain" />}
     {slug === 'thesis' && <SchematicCover src="/images/thesis/schematic.webp" />}
     {slug === 'research-workflows' && <PosterCreaturesCover src="/images/research-workflows/collate-trio.webp" />}
     {slug === 'media-language-victim-blaming' && <PhotoCover src="/images/media-language-victim-blaming/media-language-victim-blaming-keyword-search" avif={false} fit="contain" />}

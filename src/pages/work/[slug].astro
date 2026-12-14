@@ -51,6 +51,7 @@ const { entry, projects: visibleProjects } = Astro.props as {
 const { Content } = await render(entry);
 const { title, subtitle, caption, summary, links = [] } = entry.data;
 const linkLabel = (url: string) => {
+  if (url.includes('1nVNK7N8QK7jVUkG2Iz7st1G8FIozX73r')) return 'Toolkit (PDF)';
   const host = new URL(url).hostname;
   if (host === 'github.com') return 'Code and materials on GitHub';
   if (host.endsWith('github.io')) return 'Live explorer';

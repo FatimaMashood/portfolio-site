@@ -15,7 +15,7 @@ links:
   - https://kingstrustinternational.org/where-we-work/our-projects/seed-pvt-ltd/
   - https://www.youtube.com/playlist?list=PLctEDGRaX-lZ3KcX_1Oom3CRzdd5VFCCf
   - https://www.dawn.com/news/1682890
-publish: true
+publish: false
 ---
 
 I joined the SEED Ventures team in 2022, as the 2021-22 cycle of Enterprise Challenge Pakistan moved towards its national finals, and worked as the programme's communications lead. I also facilitated programme management, logistics and operations with my programme head, Mariyam Toor, the programme manager at SEED Ventures.
