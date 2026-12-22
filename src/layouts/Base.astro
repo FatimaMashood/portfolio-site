@@ -6,10 +6,12 @@ interface Props {
   title: string;
   description: string;
   showDrafts?: boolean;
+  image?: string;
 }
 
-const { title, description, showDrafts = false } = Astro.props;
-const socialImage = new URL('/images/meta-media-sovereign-bacteria/meta-07-1200.webp', Astro.site ?? Astro.url).href;
+const { title, description, showDrafts = false, image = '/images/thesis/thesis-schematic-1200.webp' } = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
+const socialImage = new URL(image, Astro.site ?? Astro.url).href;
 ---
 <!doctype html>
 <html lang="en">
@@ -19,10 +21,14 @@ const socialImage = new URL('/images/meta-media-sovereign-bacteria/meta-07-1200.
     <meta name="description" content={description} />
     <!-- unlisted for now: delete this line to let search engines index the site -->
     <meta name="robots" content="noindex, noimageindex" />
+    <link rel="canonical" href={pageUrl} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={socialImage} />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
   </head>

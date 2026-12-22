@@ -28,11 +28,11 @@ I worked on the delivery of two programmes in which people learned by trying thi
 <div class="slides-arrows"><button type="button" aria-label="Previous photo" onclick="const t=this.closest('.slides').firstElementChild;t.scrollBy({left:-t.clientWidth,behavior:'smooth'})">&larr;</button><button type="button" aria-label="Next photo" onclick="const t=this.closest('.slides').firstElementChild;t.scrollBy({left:t.clientWidth,behavior:'smooth'})">&rarr;</button></div>
 </div>
 
-I joined the Urban Sensing Lab in October 2024 as an intern at Worldstartup, with Svitlana Khrystenko as my programme lead, and stayed with it until December. My work was in facilitating the workshops and running their logistics and operations, and I was particularly involved in measuring neighbourhoods and the air quality measurements that followed.
+I joined the Urban Sensing Lab in October 2024 as an intern at Worldstartup, with Svitlana Khrystenko as my programme lead, and stayed with it until December. My work was in facilitating the workshops and running their logistics and operations, and I was particularly involved in the work on measuring your neighbourhood, including the air quality measurements that followed.
 
-In one of the workshops, an expert taught residents of various ages and backgrounds how to use air, noise and water sensors and measuring instruments. They then worked independently and in groups with the toolkits, mapped their readings, presented their findings and developed interventions they could take as a community.
+In one of the workshops, an expert taught residents of various ages and backgrounds how to use air, noise and water sensors and measuring instruments. They then worked independently and in groups with the lab's toolkits, mapped their readings, presented their findings and developed interventions they could take as a community.
 
-I supported the development of those toolkits in [English](https://drive.google.com/file/d/1nVNK7N8QK7jVUkG2Iz7st1G8FIozX73r/view) and [Dutch](https://drive.google.com/file/d/1KiSOeIPfSobxsynYFnhZ-VnKLTHVfayD/view), which take residents from defining a challenge to planning how to measure it, and also worked on the design and content of the [lab's website](https://www.urbansensinglab.nl/).
+I supported the development of these toolkits in [English](https://drive.google.com/file/d/1nVNK7N8QK7jVUkG2Iz7st1G8FIozX73r/view) and [Dutch](https://drive.google.com/file/d/1KiSOeIPfSobxsynYFnhZ-VnKLTHVfayD/view), which take residents from defining a challenge to planning how to measure it, and also worked on the design and content of the [lab's website](https://www.urbansensinglab.nl/).
 
 ## Enterprise Challenge Pakistan
 
@@ -50,7 +50,7 @@ I joined the SEED Ventures team in 2022, as the 2021-22 cycle of Enterprise Chal
 
 ### Learning by playing
 
-In the 2021-22 cycle, 715 students from 48 schools in five cities, 52 percent of them girls, followed a mentor series by young Pakistani entrepreneurs and played Pop-Up, a business simulation game, over six hours. They then pitched their own ideas with the support of over 120 trained teachers and mentors. I worked on the learning materials and sessions and on the workshops with trainers, where the game reached the people who would deliver it. Students later described it as a practical way to see how a business depends on ethics, staff, the environment and customers.
+In the 2021-22 cycle, 715 students from 48 schools in five cities, 52 percent of them girls, took part in a six-hour format spread over two to three weeks, in which they followed a mentor series by young Pakistani entrepreneurs, played Pop-Up, a business simulation game, and pitched their own ideas with the support of over 120 trained teachers and mentors. I worked on the learning materials and sessions and on the workshops with trainers, where the game reached the people who would deliver it. One student wrote that the game gave useful insight into how businesses progress, including how to make a profit while keeping customers satisfied.
 
 <iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/btJHJzhgAfE" title="Teacher and mentor training video 4, game play, from Enterprise Challenge Pakistan" loading="lazy" allowfullscreen></iframe>
 
@@ -67,7 +67,7 @@ I led the programme's communications, from press releases and social media to ph
 
 ### Measuring what happened
 
-I led the evaluation, designing the survey and feedback instruments, analysing the participant data and reporting the results, along with our digital reach through Google Analytics and LinkedIn, Instagram and Facebook analytics. In the end-line survey, 94 percent of students agreed that they could now explain social entrepreneurship to friends and family. Of the respondents, 91 percent were satisfied with their mentors and 84 percent had a better idea of whether entrepreneurship could be a career for them. I produced the content and layout of the [impact report](https://drive.google.com/file/d/1YQ0EIlKwC-6py1i1iVvWvctqtPywSU_3/view?usp=sharing) on my own under Mariyam Toor's supervision, which took me through the programme management process from end to end. I also presented the programme's progress and the students' feedback on the course to King's Trust International as its funder.
+I led the evaluation, designing the survey and feedback instruments, analysing the participant data and reporting the results, along with our digital reach through Google Analytics and LinkedIn, Instagram and Facebook analytics. In the end-line survey, 94 percent of the students who took part agreed that they could now explain social entrepreneurship to friends and family. Of the respondents, 91 percent were satisfied with their mentors and 84 percent had a better idea of whether entrepreneurship could be a career for them. I produced the content and layout of the [impact report](https://drive.google.com/file/d/1YQ0EIlKwC-6py1i1iVvWvctqtPywSU_3/view?usp=sharing) on my own under Mariyam Toor's supervision, which took me through the programme management process from end to end. I also presented the programme's progress and the students' feedback on the course to King's Trust International as its funder.
 
 <figure class="inline-figure">
   <a href="https://drive.google.com/file/d/1YQ0EIlKwC-6py1i1iVvWvctqtPywSU_3/view?usp=sharing"><img src="/images/enterprise-challenge-pakistan/report-findings-1200.webp" alt="Impact report page with the key findings of the end-line survey." loading="lazy" /></a>

@@ -5,7 +5,7 @@ subtitle: "A research workflow tool for researcher challenges, from a group clas
 category: research
 meta: "Group concept and ongoing independent research"
 caption: "with Shreyansh, Lysandros, and Pranav at Leiden University | 2024, then independent research"
-summary: "For a group project at Leiden University, we developed collate, a working prototype and poster for organising academic research. I am now extending it through independent action research, starting with a descriptive survey of how researchers organise, monitor and seek support."
+summary: "For a group project at Leiden University, we developed collate, a working prototype and poster for organising academic research. I am now extending it through independent research, starting with a descriptive survey of how researchers organise, monitor and seek support."
 role: "team member for collate and researcher responsible for the ongoing survey"
 collaborators:
   - Shreyansh
@@ -15,7 +15,7 @@ team:
   - Shreyansh
   - Lysandros
   - Pranav
-tools: "conceptual mental models, cognitive load theory, web prototype, literature review, anonymised Typeform survey, action research"
+tools: "conceptual mental models, cognitive load theory, web prototype, literature review, anonymised Typeform survey"
 images:
   - /images/research-workflows/collate-poster-full-2000.webp
   - /images/research-workflows/collate-landing-screen-1200.webp
@@ -42,7 +42,7 @@ links: []
 publish: true
 ---
 
-This page covers two projects, and the second grows out of the first. The first is collate, a group class project at Leiden University in 2024. The second is my own ongoing research, which began with collate's open questions and is still in progress. The page follows that order, so the group work comes first and my independent work starts under the second heading.
+Collate began as a group class project at Leiden University in 2024, and its open questions led to my own ongoing research.
 
 ## Collate
 
@@ -94,7 +94,7 @@ We did not user-test or evaluate collate. We had planned to compare reading with
 
 ### Why a survey
 
-Collate grew out of student researchers' challenges, and working on it showed us that supervisors and other academic stakeholders have many of their own. I wanted to look at all of these groups together instead of isolating any of them, and I wanted evidence about how they actually work before building further. This part is my own action research. It aims to ground the design in evidence and to develop it through cycles of identifying a problem, trying a solution and gathering feedback from the people it is for.
+Collate grew out of student researchers' challenges, and working on it showed us that supervisors and other academic stakeholders have many of their own. I wanted to look at all of these groups together instead of isolating any of them, and I wanted evidence about how they actually work before building further. This part is my own research, which aims to ground the design in evidence and to develop it with feedback from the people it is for.
 
 The literature already points to real difficulties. In one study, 66% of La Salle University student researchers struggled to complete their research on time (Bocar, 2009). In Turkey, 62% of postgraduate students named methodology issues as their main challenge (Akyurek and Afacan, 2018). Nearly 70% of researchers had difficulty balancing academic workload and personal commitments (Kulkarni, 2021). A survey let me see whether a small group of researchers I could reach described similar problems.
 
@@ -110,7 +110,7 @@ My question is how we might streamline the research process for academics, stude
 
 I am using a mixed-methods approach. Two parts are done and the rest are planned.
 
-Done so far are the literature review, the competitor analysis and the survey. The survey is described below, and the personas and journey maps were built from its responses.
+Done so far are the literature review, the competitor analysis and the survey. The survey is described below.
 
 Still planned are semi-structured interviews to understand the reasons behind the main pain points, focus groups with researchers from different fields to check the findings, and an ethnographic study of students in thesis advisor meetings or research courses. I will also build a low-fidelity prototype from the survey insights and test it with users. A wider review of global best practice, including Khanmigo, is also planned. None of these planned steps has happened yet.
 
@@ -118,7 +118,7 @@ Still planned are semi-structured interviews to understand the reasons behind th
 
 I made a short anonymised Typeform survey, chosen for its friendly interface and casual but purposeful tone. It asked how people organise papers, what makes research difficult, how important five features are, how they track progress, what makes monitoring progress hard, and which guidance formats they prefer. The target group was master's and PhD students, faculty and independent researchers who were actively doing research or writing academic papers.
 
-I recruited through snowball sampling, which included Leiden University students, and offered no incentives. Nine people responded between November 2024 and May 2025. They were two graduate students, two undergraduates, two postgraduates, one educator and two who chose other, working or studying in fields such as medicine, finance, classics, data science and electrical engineering. I first analysed seven responses, and two more have since come in. Eight of the nine answered both ranking questions.
+I recruited through snowball sampling, which included Leiden University students, and offered no incentives. Nine people responded between November 2024 and May 2025. They were two graduate students, two undergraduates, two postgraduates, one educator and two who chose other, working or studying in fields such as medicine, finance, classics, data science and electrical engineering. Eight of the nine answered both ranking questions.
 
 <figure class="inline-figure">
   <img src="/images/research-workflows/research-survey-questions-1200.webp" alt="Typeform editor listing the survey questions on the left and the survey start screen on the right." width="1200" height="1335" loading="lazy" />
@@ -129,7 +129,7 @@ I recruited through snowball sampling, which included Leiden University students
 
 Five of the nine respondents kept papers as computer files, and two said they had no system. For tracking progress, four said they had no systematic way, two used spreadsheets, one relied on supervisor meetings and one kept a manual journal. One left this blank.
 
-The difficulty question asked people to order seven items from most to least difficult, where 7 was most difficult. Collaborating with others had the highest mean position at 5.50. Spending too much time reading and understanding complex research were both at 4.50. Finding the right papers was lowest at 2.50. These are positions in an ordered list and not conventional ratings, and they come from eight answers.
+The difficulty question asked people to order seven items from most to least difficult, where 7 was most difficult. Collaborating with others had the highest mean position at 5.50. Two items, spending too much time reading and understanding complex research, shared a mean of 4.50. Finding the right papers was lowest at 2.50. These are positions in an ordered list and not conventional ratings, and they come from eight answers.
 
 <figure class="inline-figure">
   <img src="/images/research-workflows/average-research-difficulties.svg" alt="Bar chart of average difficulty positions for seven research difficulties, from collaborating with others at 5.50 to finding the right papers at 2.50." width="600" height="440" loading="lazy" />
@@ -156,34 +156,6 @@ For guidance, respondents could pick several formats. Personalised AI advice, st
   <img src="/images/research-workflows/preferred-research-guidance.svg" alt="Bar chart of preferred guidance formats among nine respondents, with personalised AI advice, step-by-step guides and short tutorials at five each." width="600" height="440" loading="lazy" />
   <figcaption>Preferred guidance formats among nine respondents, who could select several</figcaption>
 </figure>
-
-### Personas
-
-I developed two fictional personas from the survey responses and the literature, a PhD student and a thesis advisor. They are not real people, and I used them to keep the likely needs of each group in view. No thesis advisor answered the survey, so the advisor persona draws on the literature and on what we saw while working on collate, which makes that perspective the least evidenced so far.
-
-<div class="persona-grid"><article class="persona"><header class="persona-head"><img src="/images/research-workflows/persona-sara.webp" alt="" width="64" height="64" loading="lazy" /><div><h4>Sara, 29, the stressed PhD student</h4><p class="persona-role">Third-year PhD student in electrical engineering</p></div></header><div class="persona-cols"><div><h5>Pain points</h5><ul><li>Overwhelmed by massive amounts of literature</li><li>Struggles to track advisor feedback and revisions</li><li>Finds it difficult to structure research milestones</li></ul></div><div><h5>Needs and goals</h5><ul><li>A way to track reading progress and insights</li><li>A structured system for advisor feedback and revisions</li><li>Step-by-step research planning tools</li></ul></div><div><h5>Features required</h5><ul><li>Progress tracking and milestones</li><li>Feedback integration</li><li>Collaboration with other PhD students and colleagues</li><li>Step-by-step guides</li></ul></div></div></article><article class="persona"><header class="persona-head"><img src="/images/research-workflows/persona-rob.webp" alt="" width="64" height="64" loading="lazy" /><div><h4>Dr. Rob, 50, the overloaded thesis advisor</h4><p class="persona-role">University professor and thesis advisor</p></div></header><div class="persona-cols"><div><h5>Pain points</h5><ul><li>Manages several students and struggles to track their progress</li><li>Wants better collaboration tools for research discussions</li><li>Needs to monitor students’ literature reviews and citations</li></ul></div><div><h5>Needs and goals</h5><ul><li>A centralised system to monitor student progress</li><li>Efficient ways to give structured feedback</li><li>AI-generated summaries of students’ work</li></ul></div><div><h5>Features required</h5><ul><li>A progress visualisation dashboard</li><li>A research guide and checklists</li><li>A feedback loop for online comments</li></ul></div></div></article></div>
-
-<p class="credit-line">Persona icons: "persona" by Yu luck, from Noun Project</p>
-
-### Journey maps
-
-A journey map follows one persona through the research process and shows where a tool like collate could help. I mapped Sara across six stages and Dr. Rob across four.
-
-#### Journey map for Sara, the PhD student
-
-Sara's goal is to conduct a structured literature review and track research milestones.
-
-<table class="journey"><thead><tr><th>Stage</th><th>Task</th><th>Pain points</th><th>Role of collate</th></tr></thead><tbody><tr><td data-label="Stage">1. Literature search</td><td data-label="Task">Find relevant papers</td><td data-label="Pain points">Overwhelming number of sources, and it is hard to filter for quality</td><td data-label="Role of collate">AI-assisted smart search for relevant papers</td></tr><tr><td data-label="Stage">2. Reading and understanding</td><td data-label="Task">Summarise key ideas</td><td data-label="Pain points">Complex language, and key points are hard to extract</td><td data-label="Role of collate">AI summarisation and key findings</td></tr><tr><td data-label="Stage">3. Organising and synthesising</td><td data-label="Task">Categorise research themes</td><td data-label="Pain points">Hard to track citations, and insights get lost</td><td data-label="Role of collate">Visual mapping to connect research ideas</td></tr><tr><td data-label="Stage">4. Writing and structuring</td><td data-label="Task">Draft research sections</td><td data-label="Pain points">Struggles to integrate advisor feedback</td><td data-label="Role of collate">A feedback loop to incorporate comments and edits</td></tr><tr><td data-label="Stage">5. Advisor meetings</td><td data-label="Task">Discuss progress</td><td data-label="Pain points">Unclear research milestones and misaligned expectations</td><td data-label="Role of collate">A progress tracking and metrics dashboard</td></tr><tr><td data-label="Stage">6. Revising and submitting</td><td data-label="Task">Edit and finalise the thesis</td><td data-label="Pain points">Last-minute rush and a lack of structured guidance</td><td data-label="Role of collate">A research guide with checklists</td></tr></tbody></table>
-
-Sara needs structured research tracking, feedback integration and organisation tools to streamline the PhD workflow.
-
-#### Journey map for Dr. Rob, the thesis advisor
-
-Dr. Rob's goal is to track student progress and give feedback efficiently.
-
-<table class="journey"><thead><tr><th>Stage</th><th>Task</th><th>Pain points</th><th>Role of collate</th></tr></thead><tbody><tr><td data-label="Stage">1. Reviewing literature</td><td data-label="Task">Evaluate the student’s research direction</td><td data-label="Pain points">Students lack a structured approach</td><td data-label="Role of collate">Personalised research guidance</td></tr><tr><td data-label="Stage">2. Providing feedback</td><td data-label="Task">Annotate student drafts</td><td data-label="Pain points">Too many scattered versions of documents</td><td data-label="Role of collate">A centralised feedback loop for revisions</td></tr><tr><td data-label="Stage">3. Tracking progress</td><td data-label="Task">Monitor research milestones</td><td data-label="Pain points">Hard to assess student progress at a glance</td><td data-label="Role of collate">A progress visualisation dashboard</td></tr><tr><td data-label="Stage">4. Final review</td><td data-label="Task">Approve the thesis submission</td><td data-label="Pain points">Students miss key requirements</td><td data-label="Role of collate">A final checklist and research guide</td></tr></tbody></table>
-
-Dr. Rob needs a centralised platform to track several students' progress and give structured feedback.
 
 ### Limitations and next steps
 

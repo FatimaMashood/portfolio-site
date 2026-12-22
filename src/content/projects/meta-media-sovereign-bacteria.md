@@ -68,4 +68,4 @@ The classroom installation presented fermented food beside fictional documents. 
 
 ## Limitations and next steps
 
-The country theme proved difficult to depict because it required engaging with the problematic notion of borders and countries as human-made concepts. It also raised the question of how unnatural it is for an identity to be merely a representation of any one of them or of all of them together. In a future iteration, we would develop it into a workshop in which everybody prepares their own sauerkraut jar, as we did for this installation.
+The country theme proved difficult to depict because it required engaging with the problematic notion of borders and countries as human-made concepts. It also raised the question of how unnatural it is to reduce an identity to any one of these borders or countries, or even to all of them together. In a future iteration, we would develop it into a workshop in which everybody prepares their own sauerkraut jar, as we did for this installation.

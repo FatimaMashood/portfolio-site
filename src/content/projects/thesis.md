@@ -5,22 +5,17 @@ subtitle: "A reproducible framework and study of heart-rate synchrony between tw
 category: research
 meta: "Thesis | MSc Creative Intelligence and Technology | Leiden University | The Netherlands | 2022 to 2024"
 caption: "Thesis | MSc Creative Intelligence and Technology | Leiden University | The Netherlands | 2022 to 2024"
-summary: "For my master's thesis, I explored whether heart-rate synchrony between two people relates to how well they collaborate in the cooperative game Overcooked. Across 42 observations from seven pairs, the findings suggest a weak relationship between synchrony and collaboration that was not statistically significant, and familiarity between the partners made no significant difference to either their synchrony or their game score."
+summary: "For my master's thesis, I explored whether heart-rate synchrony between two people relates to how well they collaborate in the cooperative game Overcooked, through a study of seven pairs who each played six rounds."
 role: "I designed the study, built the game and sensor setup, ran the sessions, and analysed the data with guidance from my supervisors, Maarten Lamers and Max van Duijn."
 collaborators: []
 tools: "Overcooked, PPG sensors, Arduino, sensor server, Docker, Python, JASP"
 images:
   - /images/thesis/overcooked-layout-1200.webp
   - /images/thesis/thesis-experiment-system-diagram-1200.webp
-  - /images/thesis/thesis-correlation-result-1200.webp
-  - /images/thesis/thesis-gender-anova-1200.webp
 image_alt:
   - "Annotated Overcooked kitchen with the pot, onion, tomato and dish dispensers, serving areas, both players, orders, score and time left."
   - "Hand-drawn system diagram connecting the sensor server, serial port, Arduino, two PPG channels, the player laptops and the Docker game environment."
-  - "Table and scatter plot of game score against maximum IBI correlation, with r = 0.145 and p = 0.361."
-  - "ANOVA table and line plot comparing maximum IBI correlations across male-male, mixed-gender and female-female observation groups."
-links:
-  - "https://github.com/FatimaMashood/MSc-thesis"
+links: []
 publish: true
 ---
 
@@ -77,22 +72,10 @@ Pearson's correlation tested the relationship between game score and synchrony, 
 
 ## Findings
 
-Across the 42 observations, maximum IBI correlation averaged 0.761 and game scores ranged from 20 to 495. Score and synchrony showed a weak positive relationship (r = 0.145, p = 0.361) that was not statistically significant, so the study could not establish that better-performing pairs were more physiologically aligned. Familiar and unfamiliar pairs also did not differ significantly in synchrony (p = 0.582) or game score (p = 0.624).
-
-<figure class="inline-figure">
-  <img src="/images/thesis/thesis-correlation-result-1200.webp" alt="Table and scatter plot of game score against maximum IBI correlation, with r = 0.145 and p = 0.361." width="1200" height="482" loading="lazy" />
-  <figcaption>Game score and maximum IBI correlation across the 42 observations</figcaption>
-</figure>
-
-The questionnaire also recorded gender, which allowed a further analysis that was not a planned question. Mean synchrony differed across male-male, mixed-gender and female-female pairs (F = 6.892, p = 0.003), while game score did not (p = 0.266). With seven pairs, only one of them male-male and one female-female, this pattern is exploratory and would need testing with more participants.
-
-<figure class="inline-figure">
-  <img src="/images/thesis/thesis-gender-anova-1200.webp" alt="ANOVA table and line plot comparing maximum IBI correlations across male-male, mixed-gender and female-female observation groups." width="1200" height="1256" loading="lazy" />
-  <figcaption>Maximum IBI correlation for male-male, mixed-gender and female-female pairs (F = 6.892, p = 0.003)</figcaption>
-</figure>
+The synchrony measure is being re-analysed, and the results will be added once that work is complete.
 
 ## Limitations and next steps
 
 An important limitation of this research was the limited sample size of seven dyads (N=14), each contributing six rounds, which limits how far the results can be generalised and means the repeated rounds are not fully independent. The game rounds were short, limited to 60 seconds each, and a simple interface and version of the Overcooked virtual game was used. Furthermore, while the PPG sensors were practical and ethically aligned with this study design, they were also less precise than laboratory equipment would be, so unreliable readings were ruled out, resulting in an even smaller dataset.
 
-Future research could use a larger sample, longer or more demanding tasks, a scale for familiarity in place of two categories, and an analysis that accounts for the repeated rounds. Combining PPG with ECG and with measures such as skin conductance, eye tracking or neural activity could also test whether the alignment holds across signals. The public [MSc thesis repository](https://github.com/FatimaMashood/MSc-thesis) holds the sensor code and the preprocessing and analysis notebooks needed to reproduce or extend the experiment.
+Future research could use a larger sample, longer or more demanding tasks, a scale for familiarity in place of two categories, and an analysis that accounts for the repeated rounds. Combining PPG with ECG and with measures such as skin conductance, eye tracking or neural activity could also test whether the alignment holds across signals.

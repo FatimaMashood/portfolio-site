@@ -24,11 +24,11 @@ publish: true
 
 ## Background and question
 
-Everyday speech can feel clear because familiar patterns help listeners fill gaps even when the medium is noisy. For Science to Experience, we turned that gap between signal and interpretation into a phone interaction that required visitors to decode a distorted voice.
+Everyday speech can feel clear because familiar patterns help listeners fill gaps even when the medium is noisy. For Science to Experience, where I worked on the amplitude-modulated signal system and the Arduino and PlugData prototype, we turned that gap between signal and interpretation into a phone interaction that required visitors to decode a distorted voice.
 
 ## The process
 
-We developed the concept, signal system, physical prototype and public communication as a team; I worked on the amplitude-modulated signal system and the Arduino and PlugData prototype. Amplitude modulation, the process used to alter the voice signal, made decoding part of the message, while the phone-booth format joined touch and hearing by requiring visitors to adjust the installation as they listened.
+We developed the concept, signal system, physical prototype and public communication as a team. Amplitude modulation, the process used to alter the voice signal, made decoding part of the message, while the phone-booth format joined touch and hearing by requiring visitors to adjust the installation as they listened.
 
 <figure class="inline-figure is-small">
   <img src="/images/v2-hear-me-out/v2-building-1200.webp" alt="Three group members around the freshly painted red booth in the workshop, one leaning in close to the camera and the others standing behind it." width="1200" height="1600" loading="lazy" />
@@ -41,7 +41,7 @@ As the dials approached their target settings, the voice became clearer, signall
 
 ## Outcome
 
-The installation was exhibited at V2_ in Rotterdam, where the remaining booth stood against a wall in the middle of the exhibition space and rang when a visitor came close, inviting them to pick up the handset. The record does not establish whether its final trigger played the visitor's earlier speech.
+The installation was exhibited at V2_ in Rotterdam, where the remaining booth stood against a wall in the middle of the exhibition space and rang when a visitor came close, inviting them to pick up the handset.
 
 <figure class="inline-figure">
   <img src="/images/v2-hear-me-out/v2-friends-1200.webp" alt="Five people laughing around the red booth at the exhibition, one with the handset to her ear and one pointing at her." width="1200" height="486" loading="lazy" />
@@ -50,4 +50,4 @@ The installation was exhibited at V2_ in Rotterdam, where the remaining booth st
 
 ## Limitations and next steps
 
-The final setup accommodated one visitor at a time, and nearby people could make the call difficult to follow. The project record contains no verified visitor count or structured feedback, so its intended effects remain untested.
+The final setup accommodated one visitor at a time, and nearby people could make the call difficult to follow.

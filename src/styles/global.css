@@ -1831,3 +1831,9 @@ h1,
 .slides-track img { display: block; width: 100%; height: auto; }
 .slides-arrows { display: flex; justify-content: flex-end; gap: .5rem; margin-top: .5rem; }
 .slides-arrows button { font: inherit; color: inherit; background: none; border: 1px solid currentColor; border-radius: 999px; width: 2.5rem; height: 2.5rem; cursor: pointer; }
+
+/* 44px tap targets without moving the layout */
+.site-header nav a {
+  padding: 12px 4px;
+  margin: -12px -4px;
+}

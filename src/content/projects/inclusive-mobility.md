@@ -29,7 +29,7 @@ Access to education and employment depends on being able to get there, and much 
 
 ## The process
 
-We began by documenting how mobility barriers shaped an everyday journey, through a conversation with a wheelchair-using NOWPDP employee who described leaving a sixth-floor building without ramps, which required help from his mother and took 30 to 40 minutes before a journey of about 30 minutes to work. The report also records limited accessible public transport in Karachi, where local transport workarounds had become necessary. We compared those workarounds with accessible rickshaw and Careem precedents, then used the contrasts to frame the service.
+We began by documenting how mobility barriers shaped an everyday journey, through a conversation with a wheelchair-using NOWPDP employee who described leaving a sixth-floor building without ramps, which required help from his mother and took 30 to 40 minutes before a journey of about 30 minutes to work. Accessible public transport in Karachi was limited, so local transport workarounds had become necessary. We compared those workarounds with accessible rickshaw and Careem precedents, then used the contrasts to frame the service.
 
 <figure class="inline-figure">
   <img src="/images/inclusive-mobility/mobility-02-rickshaw-project-1200.webp" alt="Front and rear views of NOWPDP's painted Rickshaw Project vehicle." width="1200" height="815" loading="lazy" />
@@ -40,7 +40,7 @@ We next spoke with stakeholders across NOWPDP and Careem, including the NOWPDP d
 
 We then mapped the consumer cycle from home to destination and used it to define the service intervention. The proposal moved from fixed pickup stops to door-to-door service because the route from home to a stop could itself be inaccessible. For an initial Karachi test, it described ten accessible vehicles in the Careem app, with possible expansion to Lahore and Islamabad, while demand, pricing, locations and fleet size remained unresolved.
 
-The report attributes the prototype and community feedback to NOWPDP's network, while also recording that it had not been tested to the required specifications. We reviewed the rear ramp, interior space and captain training, while considering different wheelchair sizes and the conditions of Karachi's roads. The final studio report combined research, service mapping, prototype critique and visual communication.
+NOWPDP's prototype vehicle, developed with people in its network, had not yet been tested to the required specifications. We reviewed the rear ramp, interior space and captain training, while considering different wheelchair sizes and the conditions of Karachi's roads. The final studio report combined research, service mapping, prototype critique and visual communication.
 
 ## Findings
 
