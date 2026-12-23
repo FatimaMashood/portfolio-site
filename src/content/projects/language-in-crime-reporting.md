@@ -5,7 +5,7 @@ subtitle: "An exploratory text analysis of Times of India crime reports from Utt
 category: research
 meta: "Digital humanities | Leiden University | 2023"
 caption: "Digital humanities | 2023"
-summary: "For my research report in a Digital Humanities course at Leiden University, I explored how the Times of India reported crime in Uttar Pradesh in 2019 by analysing the words, sentiment and emotions in its articles."
+summary: "For a research report in a Digital Humanities course at Leiden University, I investigated the language used by Times of India news reporting on crime in Uttar Pradesh in 2019, using a keyword search, sentiment analysis and emotion recognition."
 role: "I wrote this course report and carried out its text analysis."
 collaborators: []
 tools: "Word-frequency analysis, keyword search, pre-trained sentiment and emotion models"
@@ -25,17 +25,15 @@ publish: true
 
 ## Background and question
 
-News reports help people understand events, while their language can also shape how victims, perpetrators and incidents are understood. Cultivation theory, which proposes that repeated media portrayals can influence beliefs about the world, frames the question of how crime is reported (Gerbner, 2017), and earlier studies have examined how crime reporting assigns sympathy, responsibility and doubt (Taylor, 2009).
-
-Uttar Pradesh was the state covered by the available 2019 dataset, so this exploratory course study asked which words, sentiment and emotions characterise the crime reporting there.
+News reports help people understand events, and their language can also shape how victims, perpetrators and incidents are understood. Existing research on Indian media has focused on how specific crimes against women were reported, such as the 2012 Delhi gang rape case (Kaur, 2013; Nagar, 2016; Bhandari, 2021), and this study instead looked at a year of crime reporting from one state, asking which words, sentiment and emotions are used in it.
 
 ## The process
 
 ### Preparing the text
 
-Using a public Kaggle dataset containing Times of India crime news from Uttar Pradesh in 2019, the analysis began by converting the text to lowercase and removing stop words, meaning common words excluded from frequency analysis, before counting terms and preparing visual summaries. The articles had been collected under search words such as Murder, Kidnapping and Crime against women and manually annotated with reasons for the crimes, so the dataset covers crime news in general.
+The articles came from an existing public dataset of Times of India crime news from Uttar Pradesh in 2019, created for a project at IIT Kanpur, which organised the articles under search words such as "Murder", "Kidnapping" and "Crime against women" and annotated them manually with the reasons for the crimes. I cleaned the data by removing stop words and converting the text to lowercase to keep it consistent for the analysis.
 
-The frequency analysis produced a word cloud, a visual in which more frequent words appear larger, and a bar plot of the most frequent terms.
+To visualise the most prevalent words in the text, I generated a word cloud along with a plot of the words and their frequency counts.
 
 <figure class="inline-figure is-wide">
   <img src="/images/language-in-crime-reporting/language-in-crime-reporting-top-terms-1200.webp" alt="Bar chart showing the frequency of the most common words in the text, with police and said as the two highest terms." width="1200" height="518" loading="lazy" />
@@ -44,7 +42,7 @@ The frequency analysis produced a word cloud, a visual in which more frequent wo
 
 ### Searching for language patterns
 
-Terms drawn from the literature, including shame, defiance, honour, allege and alleged, claim, confess and complained, were searched for in the text, and pre-trained models were then applied for sentiment analysis, a method for classifying language as negative, neutral or positive, and for emotion recognition, which identifies emotions represented in the text.
+A keyword search then showed the frequency of terms identified in the literature review, and the text was run through pre-trained models for sentiment analysis, which categorises it as negative, neutral or positive, and for emotion recognition, which identifies the most prevalent emotions in the language.
 
 ## Findings
 
@@ -55,7 +53,7 @@ The text contained 75,828 words, with police appearing 1,617 times, said 1,574, 
   <figcaption>Counts for terms drawn from the literature</figcaption>
 </figure>
 
-The sentiment pie chart shows about three quarters negative sentiment, about a quarter neutral sentiment and no positive category, while the emotion pie chart ranks fear first, followed by sadness, disgust and anger, with anticipation small and joy negligible. Since the models classify the language as a whole, it remains open whom or what the negative language is directed at.
+Sentiment analysis indicated a majority of negative sentiment and a small proportion of neutral language, with no instance of positive sentiment, and emotion recognition showed fear, sadness and disgust as the most frequent emotions in the news articles.
 
 <figure class="inline-figure is-small">
   <img src="/images/language-in-crime-reporting/language-in-crime-reporting-sentiment-1200.webp" alt="Pie chart showing about three quarters negative sentiment, about a quarter neutral sentiment and no positive sentiment." width="1119" height="1200" loading="lazy" />
@@ -69,6 +67,4 @@ The sentiment pie chart shows about three quarters negative sentiment, about a q
 
 ## Limitations and next steps
 
-The study was limited to one English-language newspaper, one year and one state, and looking at the context in which the keywords and emotions appeared was outside its scope, which matters since terms such as accused and alleged are routine in legal reporting about suspects.
-
-Further research could then analyse the contexts in which these words appear, compare regional newspapers and connect language patterns with crime statistics.
+A limitation of this study was the reliance on an English language news source, as well as the focus on only one newspaper for one year and one state. Further investigation of the dataset can help analyse the context of terms such as "alleged" and "accused", as well as the representation of fear, and comparing local Indian newspapers from different regions can help identify the link between crime statistics and the language used in news reports.
