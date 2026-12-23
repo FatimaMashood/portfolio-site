@@ -3,17 +3,11 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
 
-const order = [
-  'thesis',
-  'programmes',
-  'enterprise-challenge-pakistan',
-  'cat-computer-interaction',
-  'talis-professional-development',
-  'inclusive-mobility',
-  'research-workflows',
-  'language-in-crime-reporting',
-  'v2-hear-me-out',
-  'meta-media-sovereign-bacteria',
+// home page headings; a published project listed in no group falls into the last one
+const groups = [
+  { id: 'research', title: 'Research', slugs: ['thesis', 'talis-professional-development', 'research-workflows', 'language-in-crime-reporting'] },
+  { id: 'design', title: 'Design and prototypes', slugs: ['cat-computer-interaction', 'inclusive-mobility', 'v2-hear-me-out', 'meta-media-sovereign-bacteria'] },
+  { id: 'programmes', title: 'Programmes and campaigns', slugs: ['programmes', 'enterprise-challenge-pakistan'] },
 ];
 const effects = {
   thesis: 'thesis',
@@ -26,6 +20,7 @@ const effects = {
   'language-in-crime-reporting': 'talis',
 } as const;
 const showDrafts = import.meta.env.DEV || process.env.SHOW_DRAFTS === '1';
+const order = groups.flatMap((group) => group.slugs);
 const position = (slug: string) => {
   const index = order.indexOf(slug);
   return index === -1 ? order.length : index;
@@ -35,6 +30,11 @@ const projects = (await getCollection('projects'))
   .sort((a, b) => position(a.data.slug) - position(b.data.slug))
   // the combined programmes card stands in for the ECP card once it is shown
   .filter((entry, _, all) => entry.data.slug !== 'enterprise-challenge-pakistan' || !all.some((e) => e.data.slug === 'programmes'));
+const grouped = groups.map((group, i) => ({
+  ...group,
+  entries: projects.filter((entry) =>
+    group.slugs.includes(entry.data.slug) || (i === groups.length - 1 && !order.includes(entry.data.slug))),
+}));
 ---
 <Base title="Selected work | Fatima Mashood" description="I'm Fatima, an interdisciplinary design researcher based in The Hague, Netherlands, with an MSc in Creative Intelligence and Technology from Leiden University. My work spans empirical and action research and multimedia design, in projects ranging from human-computer and cat-computer interaction to education research, inclusive design and programme delivery, and from prototypes to installations." showDrafts={showDrafts}>
   <main id="content">
@@ -42,11 +42,17 @@ const projects = (await getCollection('projects'))
       <h1>Selected work</h1>
       <p>I'm Fatima, an interdisciplinary design researcher based in The Hague, Netherlands, with an MSc in Creative Intelligence and Technology from Leiden University. My work spans empirical and action research and multimedia design, in projects ranging from human-computer and cat-computer interaction to education research, inclusive design and programme delivery, and from prototypes to installations.</p>
     </header>
-    <section class="work-group" aria-label="Selected work">
-      <div class="grid">
-        {projects.map((entry) => <Card entry={entry} fx={effects[entry.data.slug] ?? 'talis'} />)}
-      </div>
-    </section>
+    <nav class="group-links" aria-label="Kinds of work">
+      {grouped.map((group) => <a href={`#${group.id}`}>{group.title}</a>)}
+    </nav>
+    {grouped.map((group) => (
+      <section class="work-group" id={group.id} aria-labelledby={`${group.id}-title`}>
+        <h2 class="group-heading" id={`${group.id}-title`}>{group.title}</h2>
+        <div class="grid">
+          {group.entries.map((entry) => <Card entry={entry} fx={effects[entry.data.slug] ?? 'talis'} />)}
+        </div>
+      </section>
+    ))}
   </main>
 </Base>
 

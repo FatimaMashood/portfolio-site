@@ -479,7 +479,7 @@ a {
   padding: 20px 20px 28px;
 }
 
-.text h2 {
+.text h3 {
   margin: 0 0 12px;
   max-width: 30ch;
   font-size: 1.5rem;
@@ -890,7 +890,7 @@ a {
     padding: 20px 20px 24px;
   }
 
-  .text h2 {
+  .text h3 {
     font-size: 1.375rem;
     line-height: 1.23;
   }
@@ -1064,7 +1064,7 @@ a {
   padding: 22px 24px 28px;
 }
 
-.text h2 {
+.text h3 {
   margin: 0 0 10px;
   max-width: 30ch;
   font-size: 24px;
@@ -1169,7 +1169,7 @@ a {
     padding: 20px 20px 24px;
   }
 
-  .text h2 {
+  .text h3 {
     font-size: 22px;
     line-height: 27px;
   }
@@ -1233,7 +1233,7 @@ a {
   padding: 24px 24px 32px;
 }
 
-.text h2 {
+.text h3 {
   max-width: 22ch;
   margin-bottom: 8px;
   font-size: clamp(26px, 2.4vw, 34px);
@@ -1263,7 +1263,7 @@ a {
     padding: 20px 20px 28px;
   }
 
-  .text h2 {
+  .text h3 {
     font-size: 28px;
   }
 }
@@ -1527,7 +1527,7 @@ a {
 
 /* titles are all lowercase; the copy in the content files stays as written */
 h1,
-.text h2,
+.text h3,
 .group-heading {
   text-transform: lowercase;
 }
@@ -1836,4 +1836,14 @@ h1,
 .site-header nav a {
   padding: 12px 4px;
   margin: -12px -4px;
+}
+
+.group-links { display: flex; flex-wrap: wrap; gap: 0 24px; width: min(1320px, calc(100% - 32px)); margin: 0 auto 8px; }
+.group-links a { padding: 12px 0; }
+.work-group { scroll-margin-top: 16px; }
+.work-group .group-heading { margin-bottom: 12px; }
+@media (min-width: 1200px) {
+  .group-links, .work-group .group-heading, .work-group .grid { width: min(1368px, calc(100% - 72px)); }
+  .work-group .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .work-group .card .text h3 { font-size: 1.5rem; }
 }
