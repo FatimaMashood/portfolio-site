@@ -5,7 +5,7 @@ subtitle: "An exploratory text analysis of Times of India crime reports from Utt
 category: research
 meta: "Digital humanities | Leiden University | 2023"
 caption: "Digital humanities | 2023"
-summary: "For a research report in a Digital Humanities course at Leiden University, I analysed the words, sentiment and emotions in Times of India crime reports from Uttar Pradesh in 2019."
+summary: "For my research report in a Digital Humanities course at Leiden University, I explored how the Times of India reported crime in Uttar Pradesh in 2019 by analysing the words, sentiment and emotions in its articles."
 role: "I wrote this course report and carried out its text analysis."
 collaborators: []
 tools: "Word-frequency analysis, keyword search, pre-trained sentiment and emotion models"
@@ -27,7 +27,7 @@ publish: true
 
 News reports help people understand events, while their language can also shape how victims, perpetrators and incidents are understood. Cultivation theory, which proposes that repeated media portrayals can influence beliefs about the world, frames the question of how crime is reported (Gerbner, 2017), and earlier studies have examined how crime reporting assigns sympathy, responsibility and doubt (Taylor, 2009).
 
-This exploratory course study focused on Uttar Pradesh, the state covered by the available 2019 dataset, and asked what words, sentiment and emotions characterise its crime reporting.
+Uttar Pradesh was the state covered by the available 2019 dataset, so this exploratory course study asked which words, sentiment and emotions characterise the crime reporting there.
 
 ## The process
 
@@ -55,7 +55,7 @@ The text contained 75,828 words, with police appearing 1,617 times, said 1,574, 
   <figcaption>Counts for terms drawn from the literature</figcaption>
 </figure>
 
-The sentiment pie chart shows about three quarters negative sentiment, about a quarter neutral sentiment and no positive category. The emotion pie chart ranks fear first, followed by sadness, disgust and anger, with anticipation small and joy negligible. The models do not show whom or what the negative language is directed at.
+The sentiment pie chart shows about three quarters negative sentiment, about a quarter neutral sentiment and no positive category, while the emotion pie chart ranks fear first, followed by sadness, disgust and anger, with anticipation small and joy negligible. Since the models classify the language as a whole, it remains open whom or what the negative language is directed at.
 
 <figure class="inline-figure is-small">
   <img src="/images/language-in-crime-reporting/language-in-crime-reporting-sentiment-1200.webp" alt="Pie chart showing about three quarters negative sentiment, about a quarter neutral sentiment and no positive sentiment." width="1119" height="1200" loading="lazy" />
@@ -69,6 +69,6 @@ The sentiment pie chart shows about three quarters negative sentiment, about a q
 
 ## Limitations and next steps
 
-The study was limited to one English-language newspaper, one year and one state, and it did not examine the context in which the keywords or emotions appeared. Terms such as accused and alleged are routine in legal reporting about suspects, so their counts alone say little about how a report treats the people involved.
+The study was limited to one English-language newspaper, one year and one state, and looking at the context in which the keywords and emotions appeared was outside its scope, which matters since terms such as accused and alleged are routine in legal reporting about suspects.
 
-Further research could analyse the contexts in which these words appear, compare regional newspapers and connect language patterns with crime statistics.
+Further research could then analyse the contexts in which these words appear, compare regional newspapers and connect language patterns with crime statistics.

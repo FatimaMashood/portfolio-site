@@ -42,7 +42,7 @@ links: []
 publish: true
 ---
 
-Collate began as a group class project at Leiden University in 2024, and its open questions led to my own ongoing research.
+Collate began as a group class project at Leiden University in 2024, and the questions it left open led to my own ongoing research.
 
 ## Collate
 

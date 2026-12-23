@@ -5,7 +5,7 @@ subtitle: "A reproducible framework and study of heart-rate synchrony between tw
 category: research
 meta: "Thesis | MSc Creative Intelligence and Technology | Leiden University | The Netherlands | 2022 to 2024"
 caption: "Thesis | MSc Creative Intelligence and Technology | Leiden University | The Netherlands | 2022 to 2024"
-summary: "For my master's thesis, I explored whether heart-rate synchrony between two people relates to how well they collaborate in the cooperative game Overcooked, through a study of seven pairs who each played six rounds."
+summary: "For my master's thesis, I explored whether heart-rate synchrony between two people relates to how well they collaborate in the cooperative game Overcooked, in a study where seven pairs each played six rounds."
 role: "I designed the study, built the game and sensor setup, ran the sessions, and analysed the data with guidance from my supervisors, Maarten Lamers and Max van Duijn."
 collaborators: []
 tools: "Overcooked, PPG sensors, Arduino, sensor server, Docker, Python, JASP"
@@ -72,7 +72,7 @@ Pearson's correlation tested the relationship between game score and synchrony, 
 
 ## Findings
 
-The synchrony measure is being re-analysed, and the results will be added once that work is complete.
+I am currently re-analysing the synchrony measure and will add the results once that work is complete.
 
 ## Limitations and next steps
 
